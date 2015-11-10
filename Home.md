@@ -1,0 +1,1 @@
+![Berlin hotspots](https://drive.google.com/open?id=0B1xQ0U0GNsmgTDU4ay1YOXdweEU)
